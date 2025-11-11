@@ -62,13 +62,13 @@ def draw_box_plot():
     # Draw box plots (using Seaborn)
     fig, axes = plt.subplots(1, 2, figsize=(25, 10), dpi=100)
 
-    sns.boxplot(data=df_box, x='Year', y='value', ax=axes[0])
+    sns.boxplot(data=df_box, x='year', y='value', ax=axes[0])
     axes[0].set_title('Year-wise Box Plot (Trend)')
     axes[0].set_xlabel('Year')
     axes[0].set_ylabel('Page Views')
 
     months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
-    sns.boxplot(data=df_box, x='Month', y='value', order=months, ax=axes[1])
+    sns.boxplot(data=df_box, x='month', y='value', order=months, ax=axes[1])
     axes[1].set_title('Month-wise Box Plot (Seasonality)')
     axes[1].set_xlabel('Month')
     axes[1].set_ylabel('Page Views')
